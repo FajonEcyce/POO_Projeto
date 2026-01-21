@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+C:\Users\tomas\OneDrive\Ambiente de Trabalho\Progarmação\POO\Projeto\DonkeyKong_numero1_nome1_ numero2_nome2_2024_2025\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index

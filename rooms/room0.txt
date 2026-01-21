@@ -1,0 +1,14 @@
+#0;room1.txt
+0 G    b   
+WWWWWWWSWW
+       S  
+tWSWWWWWWW
+  S    T  
+WWWWSWWWWW
+ B  S  s  
+WWWWWSWWWW
+     S H  
+WWWWWWWWWW
+
+
+
